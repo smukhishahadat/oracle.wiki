@@ -1,5 +1,8 @@
 # Start listner
-mkdir /var/tmp/.oracle
-chmod 01777 /var/tmp/.oracle
-chown root /var/tmp/.oracle
-chgrp root /var/tmp/.oracle
+`mkdir /var/tmp/.oracle`
+
+`chmod 01777 /var/tmp/.oracle`
+
+`chown root /var/tmp/.oracle`
+
+`chgrp root /var/tmp/.oracle`
