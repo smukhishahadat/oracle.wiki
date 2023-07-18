@@ -6,3 +6,6 @@
 `chown root /var/tmp/.oracle`
 
 `chgrp root /var/tmp/.oracle`
+
+
+`lsnrctl start LISTENER`
