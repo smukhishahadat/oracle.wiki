@@ -16,13 +16,13 @@ http://www.oracle.com/technetwork/products/express-edition/downloads/index.html
 ( You will need to create a free oracle web account if you don't already have it )
 
 2) Unzip it :
-unzip oracle-xe-11.2.0-1.0.x86_64.rpm.zip
+`unzip oracle-xe-11.2.0-1.0.x86_64.rpm.zip`
 
 3) Install the following packages :
-sudo apt-get install alien libaio1 unixodbc vim
+`sudo apt-get install alien libaio1 unixodbc vim`
 
 4) Convert the red-hat ( rpm ) package to Ubuntu-package :
-sudo alien --scripts -d oracle-xe-11.2.0-1.0.x86_64.rpm
+`sudo alien --scripts -d oracle-xe-11.2.0-1.0.x86_64.rpm`
 
 (Note: this may take a while , till that time you can go for step 5 )
 
