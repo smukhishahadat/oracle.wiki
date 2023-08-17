@@ -9,3 +9,8 @@
 
 
 `lsnrctl start LISTENER`
+
+sqlplus sys as sysdba
+
+Run startup after login
+
